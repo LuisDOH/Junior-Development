@@ -1,0 +1,21 @@
+.box {
+    background-color: rgb(255, 30, 0);
+    height: 50vh;
+    padding: 1px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.boxi {
+    background-color: blue;
+    border: 2px solid yellow;
+
+    width: 25%;
+    height: 10vh;
+
+    color: white;
+    font-size: 30px;
+    font-family: Arial;
+}

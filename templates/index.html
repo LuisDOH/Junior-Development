@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='formulario.css') }}">
+
+
+</head>
+
+<body>
+    <div>Hola Mundo</div>
+    <div class="box bg-warning container">
+        <div class="boxi">Hola</div>
+        <div class="boxi">Hi</div>
+        <div class="boxi">Bonjour</div>
+    </div>
+
+    <form action="/" method="POST" class="container">
+        <h3>Datos de usuario</h3>
+        <input type="text" class="form-control" placeholder="Escriba Nombre" name="nombre">
+        <input type="text" class="form-control" placeholder="Escriba Edad" name="edad">
+        <input type="text" class="form-control" placeholder="Escriba Ciudad" name="ciudad">
+
+        <button>Enviar Informacion</button>
+    </form>
+
+</body>
+
+</html>
