@@ -5,13 +5,15 @@
 
 .ribon {
     background-color: rgb(44, 179, 172);
-    height: 50px;
+    height: 5px;
 }
 
 .navbar {
     display: flex;
     justify-content: space-between;
     padding: 15px 70px;
+
+    box-shadow: 0px 5px 10px rgba(62, 62, 62, 0.228);
 }
 
 .navbar ul {
@@ -32,8 +34,8 @@
 }
 
 .navbar button {
-    border: solid 1px rgb(255, 171, 16);
-    background-color: rgb(255, 171, 16);
+    border: solid 1px rgb(253, 162, 56);
+    background-color: rgb(253, 162, 56);
     color: white;
 
     height: 40px;
@@ -47,6 +49,35 @@
 }
 
 .container {
-    background-color: blue;
+    background: linear-gradient(90deg, rgba(255, 171, 16, 0.2) 46%, rgba(87, 199, 133, 0.2) 100%, rgba(44, 179, 172, 0.2) 100%);
     height: 60vh;
+    padding: 5% 10%;
+
+    display: flex;
+    align-items: center;
+    gap: 15%;
+
+    color: rgb(28, 28, 28);
+
+    font-size: 50px;
+
+}
+
+.btn1 {
+    background-color: rgb(253, 162, 56);
+    border: solid 1px rgb(253, 162, 56);
+    border-radius: 5px;
+
+    width: 25%;
+    height: 50px;
+
+    color: white;
+    font-weight: bold;
+
+
+}
+
+img {
+    border-radius: 50px;
+    box-shadow: 5px 5px 50px rgba(0, 0, 0, 0.325);
 }
