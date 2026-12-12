@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename = 'cazador_metas.css')}}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="contenedor">
+        <form action="cazador_metas" method="POST">
+            <input type="text" class="form-control" name="meta">
+            <button class="btn btn-primary">Agreagr meta</button>
+        </form>
+    </div>
+
+    <div class="contenedor">
+        <h2>Metas actuales</h2>
+        <table class="table table-hover">
+            <thead>
+                <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">Titulo</th>
+                    <th scope="col">Conpletada</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for meta in metas %}
+                <tr>
+                    <td>{{meta.id}}</td>
+                    <td>{{meta.titulo}}</td>
+                    <!-- <td>{{meta.completada}}</td> -->
+                    <td>
+                        <input type="checkbox" disabled value="{{ meta.id }}" {% if meta.completada %}checked{% endif %}
+                            style="font-size: 1.4rem;">
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+</body>
